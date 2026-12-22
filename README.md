@@ -1,4 +1,4 @@
-# Yapp
+# Yapp (the good change)
 
 Yapp is a small Twitter-style social app built as a course project. Users can publish short posts, follow people, and like posts. The project uses procedural PHP, MySQL, and plain HTML, CSS, and JavaScript.
 
